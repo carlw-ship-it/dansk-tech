@@ -1,5 +1,11 @@
 [
   {
+    "name": "Ticketo.dk",
+    "url": "https://ticketo.dk",
+    "description": "Billetsystem og tilmelding til events med MobilePay, QR-scanner, salsplan, API og webhooks. Gratis for arrangøren. Gæsten betaler et gebyr på betalte billetter. Gratis billetter koster 0 kr.",
+    "alternatives": ["Eventbrite", "Ticketmaster, Billetto, SafeTicket"]
+  },
+  {
     "name": "Adbull SEO-tjek",
     "url": "https://adbull.dk/vaerktoejer/seo-tjek/",
     "description": "Gratis SEO-tjek på dansk. Tjekker 20 punkter på en side og viser de tre ting, der bør rettes først. Kræver ikke login.",
